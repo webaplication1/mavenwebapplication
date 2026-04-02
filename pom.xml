@@ -97,14 +97,14 @@
 	
 	    <repository>
 	      <id>nexus</id>
-	      <name> Releases Nexus Repository</name>
-	      <url>http://172.31.42.154:9980/technologies/repository/canarabank-snapshot/</url>
+	      <name>indianpost-Release Nexus Repository</name>
+	      <url>http://13.204.62.253:8081/repository/indianpost-Release/</url>
 	    </repository>
 	    
 	    <snapshotRepository>
 	      <id>nexus</id>
-	      <name> Snapshot Nexus Repository </name>
-	      <url>http://172.31.42.154:9980/technologies/repository/canarabank-release/</url>
+	      <name>indianpost-Snapshot Nexus Repository</name>
+	      <url>http://13.204.62.253:8081/repository/indianpost-Snapshot/</url>
 	    </snapshotRepository>
 	    
 	</distributionManagement>
